@@ -32,7 +32,7 @@ ninja.data = [{
           },
         },{id: "nav-cv",
           title: "cv",
-          description: "Updated November 2026.",
+          description: "Updated December 2026.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/cv/";
