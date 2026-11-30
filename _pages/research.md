@@ -14,7 +14,7 @@ nav_order: 3
   <h2 class="category">arctic hydroclimate and water isotopes</h2>
 </a>
 
-As a Research Scientist I at INSTAAR, I work with Dr. Bradley Markle to understand Arctic hydroclimate. I develop machine learning models trained on Lagrangian back trajectories (the paths air parcels take through the atmosphere) coupled to water isotope distillation. This work connects atmospheric transport and the processes that change water isotopes to the climate signals we observe in polar environments.
+As a Research Scientist I at INSTAAR, I work with Dr. Bradley Markle to understand Arctic hydroclimate. I develop machine learning models trained on Lagrangian back-trajectories (the paths air parcels take through the atmosphere) coupled to water isotope distillation. This work connects atmospheric transport and the processes that change water isotopes to the climate signals we observe in polar environments.
 
 My research also spans permafrost methane, drone-based atmospheric sampling, and ice-core records. [Explore my publications and manuscripts in progress]({{ '/publications/' | relative_url }}).
 

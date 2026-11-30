@@ -24,7 +24,7 @@ announcements:
   limit: 5 # leave blank to include all the news in the `_news` folder
 ---
 
-Isotopes carry clues to the physical and chemical processes happening all around us. I am a Research Scientist I at the Institute of Arctic and Alpine Research (INSTAAR), University of Colorado Boulder, working with Dr. Bradley Markle. I study how the isotopes of water and carbon move through polar environments and what they reveal about our changing planet. My current research combines machine learning, atmospheric back trajectories, and water isotope distillation to better understand Arctic hydroclimate.
+Isotopes carry clues to the physical and chemical processes happening all around us. I am a Research Scientist I at the Institute of Arctic and Alpine Research (INSTAAR), University of Colorado Boulder, working with Dr. Bradley Markle. I study how the isotopes of water and carbon move through polar environments and what they reveal about our changing planet. My current research combines machine learning, atmospheric back-trajectories, and water isotope distillation to better understand Arctic hydroclimate.
 
 I completed my Ph.D. in Geology at CU Boulder in August 2026, advised by Dr. Tyler Jones and Dr. Irina Overeem. My dissertation explored the biogeochemical indicators of methane escape from abrupt-thaw permafrost lakes.
 

@@ -7,7 +7,7 @@ seo_description: Kevin Rozmiarek’s academic CV, including his Ph.D. in Geology
 nav: true
 nav_order: 5
 cv_pdf: CV_Kevin_Rozmiarek.pdf # you can also use external links here
-description: Updated November 2026.
+description: Updated December 2026.
 toc:
   sidebar: left
 ---

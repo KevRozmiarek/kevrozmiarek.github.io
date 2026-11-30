@@ -40,7 +40,7 @@
       year: August 2026 - Present
       description:
         - "Advisor: Dr. Bradley Markle"
-        - "Developing machine learning models trained on Lagrangian back trajectories coupled to water isotope distillation to inform hydroclimate in the Arctic."
+        - "Developing machine learning models trained on Lagrangian back-trajectories coupled to water isotope distillation to inform hydroclimate in the Arctic."
     - title: Graduate Research Assistant
       institution: Institute of Arctic and Alpine Research, CU Boulder
       year: August 2020 - August 2026
@@ -76,18 +76,18 @@
   type: time_table
   contents:
     - title: Instructor
-      institution: The University of Colorado Department of Aerospace Engineering
+      institution: The University of Colorado Ann and H.J. Smead Department of Aerospace Engineering Sciences
       year: 2024, 2025–2026
       maindescription: "Terms: August–December 2024 and August 2025–May 2026."
       description:
-        - Taught Graduate Projects, a master's graduate course which delivers a master's capstone project for a group of students. Advised two different groups, one group of four and another group of eleven. Wrote and delivered lectures on engineering project lifecycle and relevant Earth science topics. Guided student delivery on final engineering product for developing their professional portfolios.
+        - Taught Graduate Projects, a master's graduate course which delivers a graduate capstone project for a group of students. Advised two different groups, one group of four and another group of eleven. Wrote and delivered lectures on engineering project lifecycle and relevant Earth science topics. Guided student delivery on final engineering product for developing their professional portfolios.
     - title: Teaching Assistant
       institution: The University of Colorado Department of Geological Sciences
       year: August 2025 - May 2026
       description:
         - "Supervisor: Dr. Laura Chimiak"
         - "Taught Water, Energy and Environment: An Introduction to Earth Resources, a freshman level course for non-majors. Focused on an even mixture of basic geology and modern policy topics relating to subject matter. Oversaw recitations for coursework. Included mini lectures."
-    - title: Assistant Teacher
+    - title: Independent Study Instructor
       institution: The University of Colorado Department of Atmospheric and Oceanic Sciences
       year: August 2023 - December 2025
       description:
@@ -97,13 +97,13 @@
       year: January 2025 - May 2025
       description:
         - "Supervisor: Dr. Andrew Winters"
-        - "Taught Weather and Atmosphere, a freshman level course. Led course for non-majors introducing topics on the fundamentals of the atmosphere. Oversaw recitations for coursework, included mini lectures."
+        - "Taught Weather and the Atmosphere, a freshman level course. Led course for non-majors introducing topics on the fundamentals of the atmosphere. Oversaw recitations for coursework, included mini lectures."
     - title: Teaching Assistant
       institution: The University of Colorado Department of Atmospheric and Oceanic Sciences
       year: January 2024 - May 2024
       description:
         - "Supervisor: Dr. Derek Brown"
-        - "Taught Weather and Atmosphere Lab, a freshman level course. Led lab course for non-majors introducing topics on the fundamentals of the atmosphere. Created content, oversaw lab operation, and evaluated student performance. Included mini lectures."
+        - "Taught Weather and the Atmosphere Lab, a freshman level course. Led lab course for non-majors introducing topics on the fundamentals of the atmosphere. Created content, oversaw lab operation, and evaluated student performance. Included mini lectures."
     - title: Teaching Assistant
       institution: Colorado School of Mines Department of Physics
       year: January 2016 - May 2016
@@ -128,13 +128,13 @@
   contents:
     - year: 2026
       items:
-        - IPICS Travel Grant ($1500)
-        - George R. Aiken Graduate Fellowship ($3000)
+        - IPICS Travel Grant ($1,500)
+        - George R. Aiken Graduate Fellowship ($3,000)
     - year: 2025
       items:
         - Graduate School Fall 2025 Domestic Travel Grant ($650)
         - INSTAAR Graduate Student Community Award
-        - Geology Spring 2025 Travel Award ($1000)
+        - Geology Spring 2025 Travel Award ($1,000)
         - U.S. Open Ice Core Meeting Travel Award ($250)
     - year: 2024
       items:
@@ -143,7 +143,7 @@
       items:
         - Graduate School Fall 2023 Domestic Travel Grant ($450)
         - Best Poster - Front Range Isotope Day
-        - Visiting Scholar Stipend - University of Bergen ($1350)
+        - Visiting Scholar Stipend - University of Bergen ($1,350)
         - U.S. Open Ice Core Meeting Travel Award ($300)
     - year: 2015
       items:
@@ -152,7 +152,7 @@
 - title: Publications
   type: list
   contents:
-    - '<a href="/publications/">View published research and manuscripts submitted or under review.</a>'
+    - '<a href="/publications/">View published research and manuscripts in preparation or under review.</a>'
 
 - title: Selected Talks
   type: time_table
@@ -241,11 +241,19 @@
   type: time_table
   contents:
     - title: Journal Reviewer
+      institution: JGR Atmospheres, Wiley
+      year: 2026
+    - title: Journal Reviewer
       institution: The Cryosphere, Copernicus
       year: 2025
     - title: Journal Reviewer
       institution: Atmospheric Chemistry and Physics, Copernicus
       year: 2025
+    - title: UAS Flight Instructor
+      institution: University of Colorado Boulder
+      year: 2025 - Present
+      description:
+        - Certified to train CU UAS pilots for operations in US airspace
     - title: INSTAAR Student Gear Closet
       institution: Started and operates a funding pool and resource for students to receive Arctic field gear based on student needs
       year: 2024 - Present
@@ -309,10 +317,7 @@
         - Professional experience with Python, MATLAB, R, Mathematica, React, TypeScript, C++, Lua, and Java
     - title: Software Tools
       items:
-        - Autodesk Fusion, EAGLE, SolidWorks, LabVIEW, Inkscape, SIMION, PIX4Mapper, Microsoft Office Suite
-    - title: AI Tools
-      items:
-        - Claude Code, Codex, Midjourney, Kling, Perplexity, ChatGPT
+        - Autodesk Fusion, EAGLE, SolidWorks, LabVIEW, Inkscape, SIMION, Pix4Dmapper, Microsoft Office Suite
     - title: Laboratory Skills
       items:
         - Isotope ratio mass spectrometry (magnetic sector, quadrupole, and ion trap)
